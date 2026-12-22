@@ -67,24 +67,7 @@ The model runs locally through Ollama and is responsible for generating answers 
 
 The project follows a Multi-Agent RAG architecture.
 
-flowchart TD
-    A["User"] --> B["Streamlit UI"]
-    B --> C["Orchestrator Agent"]
-
-    C --> D["Retriever Agent"]
-    D --> E["FAISS Vector Database"]
-    E --> D
-
-    D --> F["Answer Generation Agent"]
-    F --> G["Ollama LLM"]
-
-    G --> H["Validator Agent"]
-    H --> I{"Is Answer Valid?"}
-
-    I -->|Yes| J["Final Answer"]
-    I -->|No| C
-
-    J --> K["Display Answer with Sources"]
+<img width="1488" height="1352" alt="image" src="https://github.com/user-attachments/assets/777e1220-7a2a-4947-9286-49ec49d885d6" />
 
 
 ### Main Workflow
